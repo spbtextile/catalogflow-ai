@@ -1,0 +1,3 @@
+## 2024-05-24 - Missing Active States and Focus Indicators in App Router Sidebars
+**Learning:** Next.js App Router sidebars mapping `navItems` often lack dynamic active states out-of-the-box, resulting in a poor UX where the user cannot tell which page is active. They also frequently miss `focus-visible` states for keyboard navigability.
+**Action:** When working on navigation sidebars, use `usePathname()` to dynamically apply `bg-paper text-ink` classes (or similar) to the active link, set `aria-current="page"`, and ensure `focus-visible:ring-2` (and appropriate color utilities like `focus-visible:ring-moss/20`) are added.
