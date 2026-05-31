@@ -1,0 +1,3 @@
+## 2024-06-25 - Improve keyboard accessibility focus states for interactive elements
+**Learning:** Using `focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/20` provides a much better keyboard accessibility focus state compared to using the bare `focus` variant which applies focus styling on mouse click which is often undesirable for buttons and links. It also aligns better with strict keyboard navigation styling rules and standard UI conventions, especially on custom elements and links.
+**Action:** Always prefer `focus-visible` states with a clear ring indicator (e.g. `focus-visible:ring-4`) over regular `focus` styles for buttons and links across the design system to prevent unsightly mouse-click rings while preserving keyboard accessibility.
