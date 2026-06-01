@@ -65,10 +65,12 @@ export function Sidebar({ user }: SidebarProps) {
           const Icon = item.icon;
 
           return (
+            // ⚡ Bolt: Disable prefetch to prevent concurrent avalanches of heavy server-side database queries on scroll
             <Link
               className="flex h-10 items-center gap-3 rounded-md px-3 text-sm font-medium text-muted transition hover:bg-paper hover:text-ink"
               href={item.href}
               key={item.href}
+              prefetch={false}
             >
               <Icon aria-hidden className="h-4 w-4" />
               {item.label}
