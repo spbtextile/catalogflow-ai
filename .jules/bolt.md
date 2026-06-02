@@ -1,3 +1,6 @@
 ## 2024-05-23 - React Cache for Next.js App Router Database Calls
 **Learning:** In Next.js App Router, functions like `getCurrentUser()` can be called multiple times across a single request (e.g., in a layout, a page, and nested server components). This causes redundant N+1 queries to the database if not properly cached.
 **Action:** Always wrap custom data-fetching functions (like Prisma queries) with `React.cache()` to memoize their execution for the duration of a server request, preventing redundant executions and improving latency significantly.
+## 2024-06-02 - Disable prefetching on list links
+**Learning:** In Next.js App Router applications, default link prefetching triggers data fetches as soon as the link enters the viewport. For lists containing many links to heavy pages (e.g., product details), this can cause a barrage of concurrent server-side database requests when scrolling, creating severe bottlenecks.
+**Action:** Always use `prefetch={false}` on `<Link>` components within long list views to prevent these avalanches. However, do not disable prefetching on primary navigation (like sidebars) as it significantly degrades perceived client-side routing speed without offering meaningful backend gains.
