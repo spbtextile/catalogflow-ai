@@ -1,0 +1,3 @@
+## 2024-06-02 - Ensure Accessible Keyboard Focus States
+**Learning:** This design system uses custom Tailwind colors (like `moss` and `ink`). Default browser focus rings often clash visually or don't contrast well against these custom colors.
+**Action:** For consistent keyboard accessibility focus states across interactive elements like buttons and links, always prefer `focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/20` (or `/10` for inputs) over bare `focus` variants. This prevents unsightly mouse-click rings while preserving strict, visible keyboard navigation styling.
