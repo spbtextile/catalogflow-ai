@@ -1,0 +1,3 @@
+## 2024-06-07 - Add consistent keyboard focus rings
+**Learning:** In Tailwind-based projects using custom colors, bare hover states or default browser focus rings create a subpar keyboard navigation experience. A custom ring strategy using `focus-visible` with a translucent color ring provides consistent, accessible focus indication without compromising mouse-click aesthetics.
+**Action:** Always apply `focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[color]/20` (or similar opacity) to all interactive elements (buttons, links, form inputs) to maintain a cohesive and accessible design system.
