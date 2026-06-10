@@ -1,0 +1,3 @@
+## 2024-05-15 - Focus-visible for accessibility
+**Learning:** Using plain `focus:` Tailwind classes on interactive elements creates unsightly focus rings when users click with a mouse, often leading designers to request removing focus outlines altogether (which hurts accessibility).
+**Action:** Always prefer `focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[color]/20` over plain `focus` variants for interactive components. This preserves strict keyboard navigation accessibility while completely hiding the focus ring for mouse/touch interactions, keeping both accessibility users and designers happy.
