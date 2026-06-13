@@ -42,7 +42,7 @@ export function LoginForm() {
           Email
         </label>
         <input
-          className="h-11 w-full rounded-md border border-line bg-white px-3 text-sm outline-none transition focus:border-moss focus:ring-4 focus:ring-moss/10"
+          className="h-11 w-full rounded-md border border-line bg-white px-3 text-sm outline-none transition focus-visible:border-moss focus-visible:ring-4 focus-visible:ring-moss/20"
           id="email"
           name="email"
           autoComplete="email"
@@ -58,7 +58,7 @@ export function LoginForm() {
           Password
         </label>
         <input
-          className="h-11 w-full rounded-md border border-line bg-white px-3 text-sm outline-none transition focus:border-moss focus:ring-4 focus:ring-moss/10"
+          className="h-11 w-full rounded-md border border-line bg-white px-3 text-sm outline-none transition focus-visible:border-moss focus-visible:ring-4 focus-visible:ring-moss/20"
           id="password"
           name="password"
           autoComplete="current-password"
@@ -76,7 +76,7 @@ export function LoginForm() {
       ) : null}
 
       <button
-        className="flex h-11 w-full items-center justify-center rounded-md bg-ink px-4 text-sm font-semibold text-white transition hover:bg-moss disabled:cursor-not-allowed disabled:opacity-60"
+        className="flex h-11 w-full items-center justify-center rounded-md bg-ink px-4 text-sm font-semibold text-white transition hover:bg-moss focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/20 disabled:cursor-not-allowed disabled:opacity-60"
         type="submit"
         disabled={isLoading}
       >
