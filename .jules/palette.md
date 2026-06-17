@@ -1,0 +1,3 @@
+## 2024-06-17 - Improve Focus States for Interactive Elements
+**Learning:** Using standard `focus:` utility classes on interactive elements like buttons and links creates unsightly focus rings when users simply click them with a mouse, leading to a degraded visual experience.
+**Action:** Always prefer `focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/20` (or `/10`) over bare `focus` variants for buttons, links, and other interactive elements. This ensures focus rings only appear during keyboard navigation, preserving accessibility while keeping mouse interactions visually clean.
