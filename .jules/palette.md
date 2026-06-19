@@ -1,0 +1,3 @@
+## 2024-06-19 - Standardized Keyboard Focus States
+**Learning:** The design system uses custom Tailwind colors like `moss`, `ink`, and `paper`. Interactive elements (buttons, links) lacked consistent keyboard focus styles, making navigation difficult for keyboard users.
+**Action:** Implemented a standard keyboard focus ring across all primary/secondary buttons and navigation links using `focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/20` to preserve the design system's aesthetic while ensuring clear accessibility. Always prefer `focus-visible` over `focus` to prevent unsightly mouse-click rings while preserving strict keyboard navigation styling.
