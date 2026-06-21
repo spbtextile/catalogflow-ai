@@ -1,0 +1,3 @@
+## 2024-05-18 - [Add focus-visible for better keyboard accessibility without unsightly mouse-click rings]
+**Learning:** Adding standard `focus` classes often results in unsightly rings when users click elements with a mouse, leading to pushback on accessibility improvements. Using `focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/20` (or `focus-visible:ring-moss/10`) ensures a clear, consistent focus state for keyboard users while maintaining a clean look for mouse users.
+**Action:** Always prefer `focus-visible` states over bare `focus` variants on interactive elements like buttons and links across the application to balance aesthetic constraints with accessibility requirements.
