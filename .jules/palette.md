@@ -1,0 +1,3 @@
+## 2024-06-22 - Proper Keyboard Accessibility Focus States
+**Learning:** This design system uses custom Tailwind colors (`moss`, `ink`, `paper`) and custom focus rings on inputs (`focus:ring-4 focus:ring-moss/10`). However, generic `hover` states on interactive elements like buttons and sidebar links lacked keyboard focus indicators. The insight is that we cannot just use `focus:` because it creates unsightly visual rings on mouse click.
+**Action:** For all interactive elements (buttons, links), use `focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/20` (or `/10`) instead of `focus:` variants. This preserves strict keyboard navigation accessibility without regressing mouse-click UX.
