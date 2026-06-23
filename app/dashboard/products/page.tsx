@@ -162,7 +162,8 @@ export default async function ProductsPage() {
                     return (
                       <tr key={product.id}>
                         <td className="py-3">
-                          <Link className="font-semibold text-ink hover:text-moss" href={`/dashboard/products/${product.id}`}>
+                          {/* ⚡ Bolt: Disabled prefetch to prevent concurrent db queries on scroll */}
+                          <Link prefetch={false} className="font-semibold text-ink hover:text-moss" href={`/dashboard/products/${product.id}`}>
                             {product.brand} {product.categoryProfile.categoryName}
                           </Link>
                           <p className="mt-1 text-xs text-muted">
