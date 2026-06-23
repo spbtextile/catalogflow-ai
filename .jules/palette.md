@@ -1,0 +1,3 @@
+## 2024-05-15 - [Consistent Keyboard Navigation Focus Styles]
+**Learning:** Adding custom Tailwind utility classes like `focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/20` to buttons enables visible, accessible focus states explicitly for keyboard navigation. This satisfies strict accessibility requirements without displaying unnecessary "unsightly mouse-click rings" during standard click interactions.
+**Action:** Consistently append these `focus-visible` ring combinations to interactive UI elements (such as buttons, links, and text inputs) throughout the codebase to ensure robust keyboard accessibility.
