@@ -1,0 +1,3 @@
+## 2024-06-24 - Consistent keyboard accessibility focus states
+**Learning:** This application uses custom Tailwind colors (`moss`, `ink`, `paper`, etc.) for its design system. Relying on default browser focus rings or simple `focus` variants can result in inconsistent styling and potentially unsightly mouse-click rings.
+**Action:** For all interactive elements like buttons, always prefer the exact utility classes `focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/20` (or `/10` where appropriate) over bare `focus` variants. This ensures a consistent, accessible keyboard navigation experience without degrading the mouse-click UI.
