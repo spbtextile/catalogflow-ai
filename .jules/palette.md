@@ -1,0 +1,3 @@
+## 2024-05-24 - Keyboard Focus States for Interactive Elements
+**Learning:** This design system relies heavily on utility classes (`focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/20`) for focus states across various interactive elements like custom buttons, links, and form inputs to ensure keyboard accessibility without affecting mouse users. These are often missed on secondary or custom elements.
+**Action:** Always proactively apply these specific `focus-visible` ring utility classes whenever introducing or updating interactive elements to maintain a consistent and accessible keyboard navigation experience.
