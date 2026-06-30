@@ -205,7 +205,8 @@ export default async function ImageStudioPage() {
                     <article className="rounded-lg border border-line p-4" key={product.id}>
                       <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
                         <div>
-                          <Link className="font-semibold text-ink hover:text-moss" href={`/dashboard/products/${product.id}`}>
+                          {/* ⚡ Bolt: Disabled prefetching on list items to prevent concurrent data fetching avalanches when scrolling. Hover prefetch still works. */}
+                          <Link className="font-semibold text-ink hover:text-moss" href={`/dashboard/products/${product.id}`} prefetch={false}>
                             {product.sku}
                           </Link>
                           <p className="mt-1 text-sm text-muted">
