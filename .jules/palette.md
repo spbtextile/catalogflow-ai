@@ -1,0 +1,3 @@
+## 2024-07-03 - Consistent Keyboard Focus and Disabled States
+**Learning:** Using `focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/20` instead of standard `focus` variants preserves strict keyboard navigation accessibility without causing unsightly mouse-click rings. Form elements and buttons also need explicit `disabled:opacity-60 disabled:cursor-not-allowed` styles for clear visual disabled states.
+**Action:** Always prefer `focus-visible` with a custom ring for interactive elements to balance a11y and aesthetics. Ensure disabled elements have both opacity changes and `cursor-not-allowed` applied explicitly if standard HTML disabled properties don't inherit them by default.
