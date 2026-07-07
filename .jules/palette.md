@@ -1,0 +1,3 @@
+## 2024-05-24 - Consistent Keyboard Focus States
+**Learning:** Custom interactive elements lacked proper focus styling, making keyboard navigation difficult.
+**Action:** Always use `focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/10` for interactive elements like buttons and links instead of bare `focus:` classes to ensure accessibility without degrading mouse user experience.
